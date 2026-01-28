@@ -1,0 +1,22 @@
+[
+  {
+    "fileName": "main-overview.mdc",
+    "description": "Complete system overview documenting the foster care management system architecture, key components, and their interactions"
+  },
+  {
+    "fileName": "metrics-algorithms.mdc",
+    "description": "Detailed documentation of foster care metrics calculations, including demographic analysis algorithms, age-based distributions, and outcome computations"
+  },
+  {
+    "fileName": "data-models.mdc",
+    "description": "Comprehensive documentation of core data models including foster children, adults, homes, placements, and their relationships"
+  },
+  {
+    "fileName": "ai-integration.mdc",
+    "description": "Technical specification of the AI insights system, including prompt engineering patterns, data analysis flows, and integration architecture"
+  },
+  {
+    "fileName": "data-flow.mdc",
+    "description": "Documentation of data flow between metrics calculation, reporting system, AI analysis, and dashboard visualization components"
+  }
+]
